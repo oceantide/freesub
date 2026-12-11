@@ -4,35 +4,48 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
-      "server": "103.88.243.142",
-      "server_port": 11592,
-      "password": "41edb44c8e",
+      "server": "222.167.237.236",
+      "server_port": 443,
+      "uuid": "6a5c4777-1341-47ac-acc2-edd4473df18d",
       "tls": {
         "enabled": true,
-        "server_name": "103.88.243.142",
-        "insecure": true
+        "server_name": "tansy-crest.cdn.cachefleet.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "3fa1cdac1830d911"
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
-      "server": "185.137.233.57",
+      "server": "185.178.208.167",
       "server_port": 443,
-      "uuid": "625b079b-68be-4b12-9fcc-17e6b467c261",
-      "flow": "xtls-rprx-vision",
+      "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
       "tls": {
         "enabled": true,
-        "server_name": "eh.vk.ru",
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "KIA2cXP0NCnJ3EuwRI4pPENSWhf17D_GJFaRetPfkEM",
-          "short_id": "eb2d4d05fe8ae476"
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
         }
       }
     },
