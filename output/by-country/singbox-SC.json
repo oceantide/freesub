@@ -5,23 +5,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe",
-      "server": "5889fet.es18.fenwould.pics",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe",
+      "server": "196.196.149.4",
       "server_port": 443,
-      "uuid": "1b60a0a8-1e24-491e-9445-038a790721af",
-      "flow": "xtls-rprx-vision",
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "tls": {
         "enabled": true,
-        "server_name": "5889fet.es18.fenwould.pics",
+        "server_name": "ec5a2bg.es2.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Mc4_vLcI7iVeW9w64qZpcbuF0Deq8fl1paj-UwSgS1U",
-          "short_id": "39437118b75c6fdd"
+          "public_key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8",
+          "short_id": "5bdc33e6167b1475"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fbff9296e4c2"
       }
     },
     {
@@ -29,14 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe"
+        "🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe"
+        "🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
